@@ -1,4 +1,4 @@
-#AWS Pancancer Workflow Launcher & CLI (L4A)
+#AWS Pancancer Workflow Launcher
 
 This guide will help you get started using the Pancancer CLI tool on Amazon's cloud.  **You are responsible for your cloud expenses for this tutorial, be careful to monitor your usage and terminate VMs when you are finished.**
 
