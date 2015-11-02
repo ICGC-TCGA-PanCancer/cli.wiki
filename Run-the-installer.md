@@ -18,3 +18,5 @@ If for some reason you need to exit this script, you can re-run it simply by exe
 ```
 bash install_bootstrap
 ```
+
+Click [here](https://github.com/ICGC-TCGA-PanCancer/cli/wiki/Inside-the-Pancancer-Launcher) to read about working inside the the Pancancer Launcher.
