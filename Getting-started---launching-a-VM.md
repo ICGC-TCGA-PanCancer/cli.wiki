@@ -73,3 +73,5 @@ Transferring your pem key file to your new VM using scp on linux can be done lik
 $ scp -i <YOUR PEM KEY FILE>.pem <YOUR PEM KEY FILE>.pem ubuntu@<YOUR VM PUBLIC DNS OR IP ADDRESS>:/home/ubuntu/.ssh/<YOUR PEM KEY FILE>.pem
 ```
    See "Transferring Files to Linux Instances from Linux Using SCP" on [this page](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html) for more details about copying files to your VM.
+
+Click [here](https://github.com/ICGC-TCGA-PanCancer/cli/wiki/Run-the-installer) to read about installing the Pancancer Launcher.
