@@ -5,23 +5,24 @@ Launch a new VM in Amazon EC2. You **must** use the AWS region "us-east-1" (AKA 
 
 #### Choosing an AMI
 Choosing an Ubuntu 14.04 AMI (here, AMI ami-d05e75b8 was used)
-![choosing an AMI](/images/1_Choose_AMI.png?raw=true "Click for larger view")
+
+![choosing an AMI](https://github.com/ICGC-TCGA-PanCancer/cli/blob/L4A/images/1_Choose_AMI.png?raw=true "Click for larger view")
 
 #### Choosing an instance type
 Choosing an m3.large instance type
-![choosing an instance type](/images/2_Choose_Instance_Type.png?raw=true "Click for larger view")
+![choosing an instance type](https://github.com/ICGC-TCGA-PanCancer/cli/blob/L4A/images/2_Choose_Instance_Type.png?raw=true "Click for larger view")
 
 #### Configuring your instance
 Configure your instance. If you want to use [termination protection](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html#Using_ChangingDisableAPITermination), this is the screen where you can enable it.
-![Configuring your instance](/images/3_Configure_Instance.png?raw=true "Click for larger view")
+![Configuring your instance](https://github.com/ICGC-TCGA-PanCancer/cli/blob/L4A/images/3_Configure_Instance.png?raw=true "Click for larger view")
 
 #### Adding storage
 Setting up storage. 40 GB should be sufficient.
-![Add Storage](/images/4_Add_Storage.png?raw=true "Click for larger view")
+![Add Storage](https://github.com/ICGC-TCGA-PanCancer/cli/blob/L4A/images/4_Add_Storage.png?raw=true "Click for larger view")
 
 #### Setting tags
 Setting tags on your instance. Here, you can set the instance name that your VM will use.
-![Tag instance](/images/5_Tag_Instance.png?raw=true "Click for larger view")
+![Tag instance](https://github.com/ICGC-TCGA-PanCancer/cli/blob/L4A/images/5_Tag_Instance.png?raw=true "Click for larger view")
 
 #### Configuring security groups
 Configuring security groups for your instance. You can use an existing group, or let AWS create a new one. *Notice that the rules have been set to allow ssh access from the source "My IP".* It is **very** important to restrict traffic to your VMs to *only* the machines that *need* access. **Avoid** using the "Anywhere" source. If you need to allow access from an IP address that is not "My IP", you can use a Custom IP source.
@@ -30,26 +31,26 @@ When you choose the "MyIP" option, The AWS Console will attempt to determine the
 
 **IMPORTANT:** Please make a note of the *name* of the security group that is chosen at this step, you _will_ need it later.
 
-![Security Groups](/images/6_Security_Group.png?raw=true "Click for larger view")
+![Security Groups](https://github.com/ICGC-TCGA-PanCancer/cli/blob/L4A/images/6_Security_Group.png?raw=true "Click for larger view")
 
 #### Review and Launch
 When you have completed configuring Security Groups, you should see a "Review and Launch" button. Clicking on that will bring up a Review page where you can review your instance details:
 
-![Review](/images/Review.png?raw=true "Click for a larger view")
+![Review](https://github.com/ICGC-TCGA-PanCancer/cli/blob/L4A/images/Review.png?raw=true "Click for a larger view")
 
 Once you have reviewed your choices, you can click the Launch button to move on the the next step: [Choosing or Generating an SSH key pair](#choosing-or-generating-an-ssh-key-pair).
 
 #### Choosing or generating an SSH key pair
 When AWS is ready to launch your VM, it will prompt you to choose an existing SSH key or to create a new one, like this:
 
-![Choose or Create a key](/images/AWS_Create_Key.png?raw=true "Click for a larger view")
+![Choose or Create a key](https://github.com/ICGC-TCGA-PanCancer/cli/blob/L4A/images/AWS_Create_Key.png?raw=true "Click for a larger view")
 
 Click [here](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html#having-ec2-create-your-key-pair) for more information about creating AWS key pairs.
 
 ### SSH to VM
 
 Once the VM is running, log in to your new VM over ssh. If you are not sure how to connect to your VM using ssh, right-click on your VM in the AWS EC2 Management Console and click "connect". You will get a detailed information from AWS about how to connect to your VM.
-![Connect to Instance](/images/AWS_connect_to_VM2.png?raw=true "Click for larger view")
+![Connect to Instance](https://github.com/ICGC-TCGA-PanCancer/cli/blob/L4A/images/AWS_connect_to_VM2.png?raw=true "Click for larger view")
 
 You will need the key you used in [this step](#choosing-or-generating-an-ssh-key-pair)
 
