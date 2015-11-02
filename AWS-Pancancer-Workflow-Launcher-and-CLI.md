@@ -1,6 +1,6 @@
 #AWS Pancancer Workflow Launcher & CLI (L4A)
 
-This quick-start guide will help you get started using the Pancancer CLI tool on Amazon's cloud.  **You are responsible for your cloud expenses for this tutorial, be careful to monitor your usage and terminate VMs when you are finished.**
+This guide will help you get started using the Pancancer CLI tool on Amazon's cloud.  **You are responsible for your cloud expenses for this tutorial, be careful to monitor your usage and terminate VMs when you are finished.**
 
 The Pancancer Workflow Launcher and Command Line Tool (CLI) L4A ("Launcher For Amazon") is a system that will allow you to schedule and execute the BWA Pancancer workflow on a fleet of virtual machines in a Amazon's EC2 cloud-computing environment.
 
