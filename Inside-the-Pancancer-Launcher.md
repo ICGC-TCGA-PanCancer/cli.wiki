@@ -119,7 +119,7 @@ $ pancancer status job_results --job_id <THE JOB_ID OF THE JOB THAT FAILED> --ty
 ```
 This will write data to a file containing the standard output that SeqWare captured while running the workflow. You can also get the standard error messages by running the above command with `stderr` instead of `stdout`. 
 
-If you this is not enough information to properly debug the failure, you can try using the [`--keep_failed` option when running the `pancancer run-workers` command, as explained in the Troubleshooting section](https://github.com/ICGC-TCGA-PanCancer/cli/wiki/Useful-tips-and-troubleshooting#https://github.com/ICGC-TCGA-PanCancer/cli/wiki/Useful-tips-and-troubleshooting#my-worker-vms-fail-and-get-shut-down-but-i-want-them-to-stay-up-and-running-so-i-can-debug-problems).
+If you this is not enough information to properly debug the failure, you can try using the [`--keep_failed` option when running the `pancancer run-workers` command, as explained in the Troubleshooting section](https://github.com/ICGC-TCGA-PanCancer/cli/wiki/Useful-tips-and-troubleshooting#my-worker-vms-fail-and-get-shut-down-but-i-want-them-to-stay-up-and-running-so-i-can-debug-problems).
 
 
 ###What's Next?
