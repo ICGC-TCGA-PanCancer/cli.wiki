@@ -16,4 +16,4 @@ Before you get started, there are a few items you will need to have available:
  - Your AWS Key and Secret Key. If you don't know your Key and Secret Key, [this](http://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSGettingStartedGuide/AWSCredentials.html) document may be able to help you.
  - If you are downloading or uploading data from/to a GNOS respository, you will need a valid GNOS key. If you are only working with S3 then a GNOS key will not be necessary.
 
-Click [here](https://github.com/ICGC-TCGA-PanCancer/cli/wiki/Getting-started---launching-a-VM) to read about the next step: launching a VM.
+Click [here](https://github.com/ICGC-TCGA-PanCancer/cli/wiki/1-Getting-started---launching-a-VM) to read about the next step: launching a VM.
