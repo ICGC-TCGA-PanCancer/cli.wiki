@@ -91,3 +91,5 @@ use_cntl:85098796-a2c1-11e3-a743-6c6c38d06053
 PM:Illumina HiSeq 2000
 ```
 _NOTE:_ You will need to do this for all of the FASTQ files you plan to submit for a donor.
+
+Once you have your BAM files prepared, you are ready to upload to your BAM file repository (such as Amazon S3 buckets).
