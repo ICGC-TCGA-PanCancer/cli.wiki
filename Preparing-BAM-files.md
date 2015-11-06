@@ -11,8 +11,10 @@ This will generate a pair of FASTQ files for every readgroup found in the BAM. O
 
 All of the BAM files ready for submission must contain necessary meta information to allow proper uploading to GNOS and handling for downstream analysis. In particular, this information is kept in the read group and comment sections of the BAM header: @RG and @CO.
 
-<!-- TODO: get the table in here
+<!-- TODO: get the table 1 in here
 The table below describes how each tag in @RG should be populated:
+
+Important parts of this table: PL, SM, ID
 -->
 
 A valid @RG line may look like:
@@ -22,6 +24,7 @@ A valid @RG line may look like:
 
 <!-- TODO: get table in here 
 Table 2 below shows how additional information for sample tracking is kept in @CO lines
+Probably not all of it: dcc_specimen_type and use_cntl very important to include
 -->
 
 An example of valid @CO lines may look like:
@@ -93,3 +96,7 @@ PM:Illumina HiSeq 2000
 _NOTE:_ You will need to do this for all of the FASTQ files you plan to submit for a donor.
 
 Once you have your BAM files prepared, you are ready to upload to your BAM file repository (such as Amazon S3 buckets).
+
+<!--
+Include sample types from Appendix
+-->
