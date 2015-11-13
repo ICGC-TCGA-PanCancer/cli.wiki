@@ -1,5 +1,5 @@
 ### Run Installer
-Download & execute the [bootstrap script](https://raw.githubusercontent.com/ICGC-TCGA-PanCancer/cli/L4A_1.0.0-rc.3/scripts/install_bootstrap) like this:
+Download & execute the bootstrap script like this:
 ```
 $ wget -qO install_bootstrap https://github.com/ICGC-TCGA-PanCancer/cli/releases/download/L4A_1.0.0-rc.3/install_bootstrap && bash install_bootstrap
 ```
