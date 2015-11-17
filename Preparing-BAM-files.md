@@ -11,6 +11,12 @@ This will generate a pair of FASTQ files for every readgroup found in the BAM. O
 
 All of the BAM files ready for submission must contain necessary meta information to allow proper uploading to GNOS and handling for downstream analysis. In particular, this information is kept in the read group and comment sections of the BAM header: @RG and @CO.
 
+Tag| Description           | Details
+---|-----------------------|-----------
+ID | Read group identifier |Unique within site:  &lt;centre_name&gt;:&lt;unique_text&gt;
+PL | Platform/technology used to produce the reads | CAPILLARY, LS454, ILLUMINA, SOLID, HELICOS, IONTORRENT, PACBIO
+SM | Sample                | The Sample UUID generated via issuing `uuidgen | tr 'A-Z' 'a-z'` at the shell. All BAM lane files to be merged into a single mapped sample (DCC definition) BAM should share the same UUID.
+
 <!-- TODO: get the table 1 in here
 The table below describes how each tag in @RG should be populated:
 
