@@ -5,7 +5,7 @@ $ wget -qO install_bootstrap https://github.com/ICGC-TCGA-PanCancer/cli/releases
 ```
 This script will install docker (you can skip this step by answering "N" if you already have docker installed), the pancancer_launcher image, and collect some basic configuration info to get the launcher started. 
 
-When the launcher asks "Would you like to run the pancancer_launcher now?", anwser "Y" to begin the next step, where you will be asked to provide answers to some questions. It will need to know:
+When the launcher asks "Would you like to run the pancancer_launcher now?", answer "Y" to begin the next step, where you will be asked to provide answers to some questions. It will need to know:
  - The path to your AWS pem key _file_ (this should be copied into `~/.ssh` on your host VM before begining the installer, as per instructions above), for example: `/home/ubuntu/.ssh/MyKeyFile.pem`.
  - The *name* of your AWS key. This is *usually* the same as the name of the key file you download from AWS. For example, an AWS key with the name "MyKey" is normally downloaded and saved as the file "MyKey.pem".
  - Your AWS Key and AWS Secret Key. If you do not know these, [this document](http://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSGettingStartedGuide/AWSCredentials.html) might be able to help you.
