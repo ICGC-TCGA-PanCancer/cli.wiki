@@ -11,6 +11,8 @@ This will generate a pair of FASTQ files for every readgroup found in the BAM. O
 
 All of the BAM files ready for submission must contain necessary meta information to allow proper uploading to GNOS and handling for downstream analysis. In particular, this information is kept in the read group and comment sections of the BAM header: @RG and @CO.
 
+The table below describes how tags in @RG should be populated:
+
 Tag| Description           | Details
 ---|-----------------------|-----------
 ID | Read group identifier |Unique within site:  &lt;centre_name&gt;:&lt;unique_text&gt;
@@ -28,10 +30,17 @@ A valid @RG line may look like:
 @RG	ID:WTSI:9399_7	CN:WTSI	PL:ILLUMINA	PM:Illumina HiSeq 2000	LB:WGS:WTSI:28085	PI:453    SM:f393ba16-9361-5df4-e040-11ac0d4844e8	PU:WTSI:9399_7	DT:2013-03-18T00:00:00+00:00
 ```
 
+The table below shows how additional information for sample tracking is kept in @CO lines:
+
 <!-- TODO: get table in here 
 Table 2 below shows how additional information for sample tracking is kept in @CO lines
 Probably not all of it: dcc_specimen_type and use_cntl very important to include
+
 -->
+Key   | Value |    Notes
+------|-------|----------
+dcc_specimen_type | See the CV terms table in the Appendix. | 	This field defines whether the sample is a tumour or normal control.
+use_cntl | If the dcc_specimen_type is not normal/control, this field will need to be populated with the UUID in the current matched (same donor) normal/control sample's @RG SM field. | If dcc_specimen_type is a normal/control, populate this field with N/A.
 
 An example of valid @CO lines may look like:
 ```
@@ -106,3 +115,34 @@ Once you have your BAM files prepared, you are ready to upload to your BAM file 
 <!--
 Include sample types from Appendix
 -->
+
+**Appendix**
+
+| Controlled vocabulary for dcc_specimen_type |
+-----------------------------------------------
+| Normal - solid tissue |
+| Normal - blood derived |
+| Normal - bone marrow | 
+| Normal - tissue adjacent to primary |
+| Normal - buccal cell |
+| Normal - EBV immortalized |
+| Normal - lymph node |
+| Normal - other |
+| Primary tumour - solid tissue |
+| Primary tumour - blood derived (peripheral blood) |
+| Primary tumour - blood derived (bone marrow) |
+| Primary tumour - additional new primary |
+| Primary tumour - other |
+| Recurrent tumour - solid tissue | 
+| Recurrent tumour - blood derived (peripheral blood) |
+| Recurrent tumour - blood derived (bone marrow) |
+| Recurrent tumour - other |
+| Metastatic tumour - NOS |
+| Metastatic tumour - lymph node |
+| Metastatic tumour - metastasis local to lymph node |
+| Metastatic tumour - metastasis to distant location | 
+| Metastatic tumour - additional metastatic | 
+| Xenograft - derived from primary tumour |
+| Xenograft - derived from tumour cell line |
+| Cell line - derived from tumour |
+| Primary tumour - lymph node |
